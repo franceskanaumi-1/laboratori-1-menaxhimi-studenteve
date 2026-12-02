@@ -1,33 +1,16 @@
-/* Seminar-Laboratori 1 - Dizajni fillestar */
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f3f6fb;
-    color: #142b50;
-    max-width: 850px;
-    margin: 50px auto;
-    padding: 30px;
+/* Grupi i butonave */
+.veprimet {
+    display: flex;
+    align-items: center;
+    gap: 8px;
     }
-    h1 {
-    color: #142b50;
-    border-bottom: 2px solid #24558a;
-    padding-bottom: 15px;
+    /* Butoni Modifiko */
+    .btn-modifiko {
+    background: #e7efff;
+    color: #174a8b;
+    padding: 8px 14px;
+    border-radius: 6px;
     }
-    h2 {
-    margin-top: 35px;
+    .btn-modifiko:hover {
+    background: #d4e4ff;
     }
-    input {
-        padding: 12px;
-        border: 1px solid #cbd5e1;
-        border-radius: 6px;
-        }
-        button {
-        padding: 12px 18px;
-        background: #142b50;
-        color: white;
-        border: none;
-        border-radius: 6px;
-        cursor: pointer;
-        }
-        button:hover {
-        background: #24558a;
-        }
