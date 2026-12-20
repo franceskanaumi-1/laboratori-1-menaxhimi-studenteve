@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="QQGKMWYDXMsZ1jQH-Wzs">
+    <mxGraphModel dx="763" dy="422" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;labelPerimeter=1;" value="Perdoruesi" vertex="1">
+          <mxGeometry height="180" width="80" x="90" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-7" parent="1" style="swimlane;swimlaneCorners=1;startSize=0;" value="" vertex="1">
+          <mxGeometry height="430" width="460" x="330" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-8" parent="ily9JgMsTr-9BqXY8EzS-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Menaxhimi i studenteve" vertex="1">
+          <mxGeometry height="30" width="140" x="84" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-9" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Regjistro studentin" vertex="1">
+          <mxGeometry height="50" width="146" x="78" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-10" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Shiko listen" vertex="1">
+          <mxGeometry height="50" width="140" x="80" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-20" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Kerko studentin" vertex="1">
+          <mxGeometry height="50" width="160" x="70" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-21" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Modifiko studentin" vertex="1">
+          <mxGeometry height="50" width="140" x="81" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-22" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Fshi studentin" vertex="1">
+          <mxGeometry height="50" width="140" x="81" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-23" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Shiko numrin total" vertex="1">
+          <mxGeometry height="60" width="152" x="78" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-37" edge="1" parent="ily9JgMsTr-9BqXY8EzS-7" source="ily9JgMsTr-9BqXY8EzS-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0.584;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" x="-0.2904" as="geometry">
+            <Array as="points" />
+            <mxPoint x="-200" y="190" as="sourcePoint" />
+            <mxPoint x="70" y="197" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-41" parent="ily9JgMsTr-9BqXY8EzS-7" style="ellipse;whiteSpace=wrap;html=1;" value="Valido emrin dhe duplikatat" vertex="1">
+          <mxGeometry height="70" width="140" x="300" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-42" edge="1" parent="ily9JgMsTr-9BqXY8EzS-7" source="ily9JgMsTr-9BqXY8EzS-9" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.982;exitY=0.631;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="ily9JgMsTr-9BqXY8EzS-41" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="250" y="135" as="sourcePoint" />
+            <mxPoint x="410" y="135" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-43" edge="1" parent="ily9JgMsTr-9BqXY8EzS-7" source="ily9JgMsTr-9BqXY8EzS-21" style="html=1;verticalAlign=bottom;labelBackgroundColor=none;endArrow=open;endFill=0;dashed=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="ily9JgMsTr-9BqXY8EzS-41" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="290" y="320" as="sourcePoint" />
+            <mxPoint x="439" y="408" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-16" edge="1" parent="1" source="ily9JgMsTr-9BqXY8EzS-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.529;exitY=0.532;exitDx=0;exitDy=0;exitPerimeter=0;" target="ily9JgMsTr-9BqXY8EzS-9" value="">
+          <mxGeometry relative="1" x="-0.185" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="330" />
+              <mxPoint x="220" y="310" />
+            </Array>
+            <mxPoint x="190" y="280" as="sourcePoint" />
+            <mxPoint x="350" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-19" edge="1" parent="1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="ily9JgMsTr-9BqXY8EzS-10" value="">
+          <mxGeometry relative="1" x="-0.2762" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="340" />
+            </Array>
+            <mxPoint x="132.16" y="350" as="sourcePoint" />
+            <mxPoint x="408" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-38" edge="1" parent="1" source="ily9JgMsTr-9BqXY8EzS-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0.064;entryY=0.4;entryDx=0;entryDy=0;exitX=0.537;exitY=0.611;exitDx=0;exitDy=0;exitPerimeter=0;entryPerimeter=0;" target="ily9JgMsTr-9BqXY8EzS-21" value="">
+          <mxGeometry relative="1" x="-0.2727" as="geometry">
+            <Array as="points" />
+            <mxPoint x="139" y="390" as="sourcePoint" />
+            <mxPoint x="400" y="394" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-39" edge="1" parent="1" source="ily9JgMsTr-9BqXY8EzS-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.506;exitY=0.638;exitDx=0;exitDy=0;exitPerimeter=0;" target="ily9JgMsTr-9BqXY8EzS-22" value="">
+          <mxGeometry relative="1" x="-0.3104" as="geometry">
+            <Array as="points" />
+            <mxPoint x="139" y="413" as="sourcePoint" />
+            <mxPoint x="400" y="417" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ily9JgMsTr-9BqXY8EzS-40" edge="1" parent="1" source="ily9JgMsTr-9BqXY8EzS-1" style="endArrow=none;html=1;rounded=1;defaultLabelBackgroundColor=page;labelPadding=0 4;curved=0;entryX=0.028;entryY=0.659;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=0.667;exitDx=0;exitDy=0;exitPerimeter=0;" target="ily9JgMsTr-9BqXY8EzS-23" value="">
+          <mxGeometry relative="1" x="-0.2727" as="geometry">
+            <Array as="points" />
+            <mxPoint x="140" y="370" as="sourcePoint" />
+            <mxPoint x="400" y="474" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
